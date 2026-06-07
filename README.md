@@ -2,7 +2,11 @@
 
 A Java Swing desktop application for managing train ticket reservations and cancellations. Built as part of the **OIBSIP (Oasis Infobyte Internship Program)**.
 
----
+<img width="585" height="613" alt="image" src="https://github.com/user-attachments/assets/d53071e6-3019-45ea-8f40-f1b2fa77a6ae" />
+
+<img width="1025" height="883" alt="image" src="https://github.com/user-attachments/assets/7005005b-ab0a-41c7-87fa-99ddc1e40874" />
+
+<img width="1020" height="879" alt="image" src="https://github.com/user-attachments/assets/8d27f573-f12d-4e25-8a96-b30644230ab2" />
 
 ## 📌 Features
 
